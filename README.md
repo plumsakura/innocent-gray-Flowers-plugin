@@ -22,7 +22,7 @@
 
 ## 3. 根本原因
 - `FLOWERS_CHS.exe` 使用 **2016 年老版本 Enigma Virtual Box（`.enigma1` / `.enigma2`）** 封壳，其虚拟文件系统 Hook 与新版 Windows 11 底层 API 不兼容，导致启动即崩溃。
-- 即使在不使用 Locale Emulator、且位于非纯英文路径（如 `D:\Galgame\flowers\FLOWERS_中文测试\`）下，只要去掉该 EVB 外壳并完整释放内嵌文件即可正常运行。
+- 即使在不使用 Locale Emulator、且位于非纯英文路径（如 `D:\Galgame\flowers\FLOWERS_中文测试\`），和不含2.4运行库的情况下，只要去掉该 EVB 外壳并完整释放内嵌文件即可正常运行。
 
 ---
 
